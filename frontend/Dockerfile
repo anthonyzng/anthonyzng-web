@@ -19,10 +19,12 @@ RUN for name in VITE_API_BASE_URL VITE_TURNSTILE_SITE_KEY; do \
     && npm run build
 
 # --- runtime --------------------------------------------------------------------------------
-# Pinned to 1.31.7 or later: the fix for the October 2026 nginx advisories (CVE-2026-15176 and others).
-FROM nginxinc/nginx-unprivileged:1.31.7-alpine@sha256:b5047b9b76845eac124358373c6852377c52e4b05834a47647e955dd91cb8f1e AS runtime
-# The base image is still on Alpine 3.24.2: take every package of the current 3.24 release (3.24.4,
-# which includes the brotli-libs fix for CVE-2026-111497 (HTTP2Shell)) until it is rebuilt.
+# Pinned to 1.31.10 or later: the fixes for the November 2026 nginx advisories (CVE-2026-123007,
+# CVE-2026-118899, CVE-2026-132779 and others). From 1.31.7 the image is published as
+# nginx/nginx-unprivileged on Docker Hub (formerly nginxinc/nginx-unprivileged).
+FROM nginx/nginx-unprivileged:1.31.10-alpine@sha256:86628f2c9eaa5e84e3b98d25e26563c4a4f9b0ead9cf5656da4731d86e0621de AS runtime
+# The base image lags Alpine's package fixes (expat, libxml2, zlib and zstd in November 2026): take
+# every current 3.24 package until it is rebuilt.
 USER root
 RUN apk upgrade --no-cache
 USER 101
