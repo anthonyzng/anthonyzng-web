@@ -14,9 +14,9 @@ visitor's browser, not on the server).
 
 | File | Stage / service | Role | Image | Digest | OS; runtime in image |
 |---|---|---|---|---|---|
-| backend/Dockerfile | build | build only | `python:3.14-slim` |  | Debian GNU/Linux 13 (trixie) (13.7); Python 3.14.9 |
-| backend/Dockerfile | runtime | runtime (shipped image) | `python:3.14-slim` |  | Debian GNU/Linux 13 (trixie) (13.7); Python 3.14.9 |
-| docker-compose.dev.yml | db | dev / test | `postgres:17-alpine` |  | Alpine Linux v3.24 (3.24.4); PostgreSQL 17.11 |
+| backend/Dockerfile | build | build only | `python:3.14-slim` |  | Debian GNU/Linux 13 (trixie) (13.8); Python 3.14.10 |
+| backend/Dockerfile | runtime | runtime (shipped image) | `python:3.14-slim` |  | Debian GNU/Linux 13 (trixie) (13.8); Python 3.14.10 |
+| docker-compose.dev.yml | db | dev / test | `postgres:17-alpine` |  | Alpine Linux v3.24 (3.24.4); PostgreSQL 17.12 |
 | frontend/Dockerfile | build | build only | `node:24.22.3-alpine` |  | Alpine Linux v3.24 (3.24.4); Node 24.22.3 |
 | frontend/Dockerfile | runtime | runtime (shipped image) | `nginx/nginx-unprivileged:1.31.10-alpine` | 86628f2c9eaa | Alpine Linux v3.24 (3.24.4); nginx 1.31.10 |
 
@@ -111,4 +111,4 @@ Versions are the locked ones where a lockfile exists.
 | vite | 8.3.4 | dev |
 | vitest | 5.0.4 | dev |
 
-<!-- os-cache: {"nginx/nginx-unprivileged:1.31.10-alpine@sha256:86628f2c9eaa5e84e3b98d25e26563c4a4f9b0ead9cf5656da4731d86e0621de": "Alpine Linux v3.24 (3.24.4); nginx 1.31.10", "node:24.22.3-alpine": "Alpine Linux v3.24 (3.24.4); Node 24.22.3", "postgres:17-alpine": "Alpine Linux v3.24 (3.24.4); PostgreSQL 17.11", "python:3.14-slim": "Debian GNU/Linux 13 (trixie) (13.7); Python 3.14.9"} -->
+<!-- os-cache: {"nginx/nginx-unprivileged:1.31.10-alpine@sha256:86628f2c9eaa5e84e3b98d25e26563c4a4f9b0ead9cf5656da4731d86e0621de": "Alpine Linux v3.24 (3.24.4); nginx 1.31.10", "node:24.22.3-alpine": "Alpine Linux v3.24 (3.24.4); Node 24.22.3", "postgres:17-alpine": "Alpine Linux v3.24 (3.24.4); PostgreSQL 17.12", "python:3.14-slim": "Debian GNU/Linux 13 (trixie) (13.8); Python 3.14.10"} -->

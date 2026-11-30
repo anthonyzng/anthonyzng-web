@@ -185,7 +185,8 @@ describe('content list', () => {
 
     pending.resolve(new Response(null, { status: 204 }))
     await waitFor(() => expect(statusRegion()).toHaveTextContent(`Deleted “${ACME}”.`))
-    expect(dialog).not.toHaveAttribute('open')
+    // The dialog closes in ConfirmDialog's effect, which runs after the commit that shows the status.
+    await waitFor(() => expect(dialog).not.toHaveAttribute('open'))
   })
 
   it('keeps the dialog open with the reason when a delete fails, and announces it', async () => {
