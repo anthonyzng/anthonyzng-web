@@ -229,7 +229,8 @@ describe('project editor', () => {
     await user.click(within(dialog).getByRole('button', { name: 'Remove' }))
     await waitFor(() => expect(cover()).toBeNull())
     expect(screen.getByRole('region', { name: 'Cover image' })).toBeInTheDocument()
-    expect(dialog).not.toHaveAttribute('open')
+    // The dialog closes in ConfirmDialog's effect, after the commit that drops the cover.
+    await waitFor(() => expect(dialog).not.toHaveAttribute('open'))
     await waitFor(() => expect(screen.getByLabelText('Upload an image')).toHaveFocus())
     expect(placeholder).not.toHaveAttribute('aria-invalid')
 
