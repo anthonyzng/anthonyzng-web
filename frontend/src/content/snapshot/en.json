@@ -194,6 +194,19 @@
       }
     },
     {
+      "id": "disneyland-mobile-app-hong-kong",
+      "placeholder": false,
+      "title": "Disneyland Mobile App - Hong Kong",
+      "summary": "Assisted in developing and updating the Hong Kong Disneyland mobile app.",
+      "tech": [],
+      "url": "https://play.google.com/store/apps/details?id=com.disney.hongkongdisneyland_goo",
+      "image": {
+        "url": "/api/v1/files/9bf57777-f170-4e39-a58e-2217445cd0f1",
+        "width": 1389,
+        "height": 786
+      }
+    },
+    {
       "id": "slotOne",
       "placeholder": false,
       "title": "Academic Project - Dog Breed Image Classification: CNN vs. R-CNN Performance Study",
@@ -247,6 +260,32 @@
         "url": "/api/v1/files/d05b79d3-1186-4def-84cd-95fb158f4674",
         "width": 720,
         "height": 1280
+      }
+    },
+    {
+      "id": "dasiuyan",
+      "placeholder": false,
+      "title": "dasiuyan",
+      "summary": "Da Siu Yan (打小人) is a free, mobile-first web game of Hong Kong's villain-hitting folk ritual. Name your villain, chant along and whack away bad luck. Play solo, with everything you type staying on your device, or hit together with up to 8 friends in real time.",
+      "tech": [],
+      "url": "https://dasiuyan.owwsolution.com",
+      "image": {
+        "url": "/api/v1/files/3d09b15c-7b7e-474f-824a-13359445fe4e",
+        "width": 456,
+        "height": 786
+      }
+    },
+    {
+      "id": "justamoneybook",
+      "placeholder": false,
+      "title": "owwMoneybook",
+      "summary": "owwMoneyBook 📒 A free, shared expense tracker. Snap a receipt and your phone reads it, share a book with your partner or family, and see budgets and stats at a glance. Install it on your phone in seconds 👉 moneybook.owwsolution.com",
+      "tech": [],
+      "url": "https://moneybook.owwsolution.com/app",
+      "image": {
+        "url": "/api/v1/files/81a1b40b-c32d-49f6-b655-fa266ec9ce58",
+        "width": 516,
+        "height": 944
       }
     }
   ],
