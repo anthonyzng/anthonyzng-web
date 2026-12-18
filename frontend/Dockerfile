@@ -22,7 +22,7 @@ RUN for name in VITE_API_BASE_URL VITE_TURNSTILE_SITE_KEY; do \
 # Pinned to 1.31.10 or later: the fixes for the November 2026 nginx advisories (CVE-2026-123007,
 # CVE-2026-118899, CVE-2026-132779 and others). From 1.31.7 the image is published as
 # nginx/nginx-unprivileged on Docker Hub (formerly nginxinc/nginx-unprivileged).
-FROM nginx/nginx-unprivileged:1.31.10-alpine@sha256:86628f2c9eaa5e84e3b98d25e26563c4a4f9b0ead9cf5656da4731d86e0621de AS runtime
+FROM nginx/nginx-unprivileged:1.31.11-alpine@sha256:49e1d0154e09907c0042c8ac6c48b760c3f1a36d0859bbe29be7738134d794b8 AS runtime
 # The base image lags Alpine's package fixes (expat, libxml2, zlib and zstd in November 2026): take
 # every current 3.24 package until it is rebuilt.
 USER root
