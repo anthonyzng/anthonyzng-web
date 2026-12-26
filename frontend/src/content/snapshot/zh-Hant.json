@@ -194,6 +194,19 @@
       }
     },
     {
+      "id": "disneyland-mobile-app-hong-kong",
+      "placeholder": false,
+      "title": "香港迪士尼樂園APP",
+      "summary": "協助開發及更新香港迪士尼樂園流動應用程式",
+      "tech": [],
+      "url": "https://play.google.com/store/apps/details?id=com.disney.hongkongdisneyland_goo",
+      "image": {
+        "url": "/api/v1/files/9bf57777-f170-4e39-a58e-2217445cd0f1",
+        "width": 1389,
+        "height": 786
+      }
+    },
+    {
       "id": "slotOne",
       "placeholder": false,
       "title": "學術專案 - 犬種影像分類：CNN 與 R-CNN 表現研究",
@@ -247,6 +260,32 @@
         "url": "/api/v1/files/d05b79d3-1186-4def-84cd-95fb158f4674",
         "width": 720,
         "height": 1280
+      }
+    },
+    {
+      "id": "dasiuyan",
+      "placeholder": false,
+      "title": "打小人",
+      "summary": "「打小人」免費網頁遊戲，重現香港傳統民俗。可以獨自玩，輸入嘅內容只留喺手機；亦可以同最多 8 位朋友即時一齊打。唸口訣，打走霉運！",
+      "tech": [],
+      "url": "https://dasiuyan.owwsolution.com",
+      "image": {
+        "url": "/api/v1/files/3d09b15c-7b7e-474f-824a-13359445fe4e",
+        "width": 456,
+        "height": 786
+      }
+    },
+    {
+      "id": "justamoneybook",
+      "placeholder": false,
+      "title": "Oww記帳app",
+      "summary": "owwMoneyBook 免費共享記帳本📒 拍收據自動讀取，與伴侶家人一起記，預算統計一目了然。手機即裝即用 👉 moneybook.owwsolution.com",
+      "tech": [],
+      "url": "https://moneybook.owwsolution.com/app",
+      "image": {
+        "url": "/api/v1/files/81a1b40b-c32d-49f6-b655-fa266ec9ce58",
+        "width": 516,
+        "height": 944
       }
     }
   ],
